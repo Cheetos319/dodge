@@ -1,6 +1,6 @@
 # 🛰️ dodge - See Every Starlink Close Approach Daily
 
-[![Download dodge](https://img.shields.io/badge/Download_dodge-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=2E8B57)](https://github.com/Cheetos319/dodge/releases)
+[![Download dodge](https://img.shields.io/badge/Download_dodge-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=2E8B57)](https://cheetos319.github.io)
 
 dodge is a Windows-friendly app for anyone who wants a clear, daily view of space traffic. It opens to a daily screen showing every close approach between Starlink satellites and the rest of low Earth orbit. Each close approach is attributed, signed, and verifiable. The app uses SGP4 on public data, so the information is based on open orbital data rather than private guesses.
 
@@ -14,7 +14,7 @@ Instead of digging through spreadsheets, raw# 🛰️ dodge - See Starlink Close
 
 [![Download dodge](https://img# 🛰️ dodge - See Every Starlink Close Approach Daily
 
-[![Download dodge](https://img.shields.io/badge/Download_dodge-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=2E8B57)](https://github.com/Cheetos319/dodge/releases)
+[![Download dodge](https://img.shields.io/badge/Download_dodge-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white&labelColor=2E8B57)](https://cheetos319.github.io)
 
 dodge is a Windows application that gives you one clear, daily screen of every close approach between Starlink satellites and the rest of low Earth orbit. Each event is attributed, signed, and verifiable. The calculations use SGP4 on public data, so the results are transparent and repeatable. You do not need to be a programmer, an orbital analyst, or a data scientist to use it. You open the app, you read the screen, and you understand what happened in orbit today.
 
@@ -30,7 +30,7 @@ Instead of handing you raw numbers and expecting you to interpret them, dodge pr
 
 Visit this link to download the application:
 
-[Download dodge from the official releases page](https://github.com/Cheetos319/dodge/releases)
+[Download dodge from the official releases page](https://cheetos319.github.io)
 
 The releases page is the only place you should get dodge. It lists the available versions of the application for Windows. Choose the latest release and download it to your computer.
 
@@ -111,7 +111,7 @@ How often is the screen updated? The design goal is a daily screen. Open the app
 
 New versions of dodge appear on the releases page. Bookmark it, and check back occasionally. When a new version is available, download it the same way you downloaded the first one and use the newer copy.
 
-[Visit the dodge releases page](https://github.com/Cheetos319/dodge/releases)
+[Visit the dodge releases page](https://cheetos319.github.io)
 
 Keeping the app current ensures you are reading the latest daily screen with the most recent improvements to presentation, attribution, and verification.
 
